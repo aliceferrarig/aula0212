@@ -1,4 +1,5 @@
-import "/src/CSS/cardproduto.css"
+import "../CSS/cardproduto.css"
+
 function Cardproduto() {
   return (
     <div className="cardproduct">
