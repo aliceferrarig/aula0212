@@ -5,7 +5,7 @@ function Pageprodutos() {
     <div id="produtos" className="pagecontainer">
       <h2 className="sectiontitlecenter">Catálogo de Produtos</h2>
       <div className="cardlistcontainer">
-        <CardProduto />
+        <CardProduto2 />
         <CardProduto />
         <CardProduto />
         <CardProduto />

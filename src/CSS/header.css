@@ -1,5 +1,5 @@
 .headerstyle {
-    background-color: #498D3B;
+    background-color: #50230c;
     color: white;
     padding: 15px 30px;
     display: flex;
@@ -30,6 +30,6 @@
     font-size: 18px;
 }
 .navlink:hover {
-   color: #13490a;
+   color: #000000;
    transition: 0.5s;
 }
